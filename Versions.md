@@ -1,7 +1,11 @@
 # v0.0.4
 * add select \* support for dynamic data query
 * add to support for metadata data update
-
+* add show devices|devicetypes like wildcard|where predicate
+* add execution history
+* add switch url in cli
+* add execute shell command in cli
+ 
 # v0.0.3
 * add page/size support for dynamic data query
 * add drop devicetype/device for metadata
