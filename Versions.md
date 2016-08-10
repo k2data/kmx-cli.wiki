@@ -1,6 +1,6 @@
 # v0.0.4
 * add select \* support for dynamic data query
-* add update to support for metadata data
+* add to support for metadata data update
 
 # v0.0.3
 * add page/size support for dynamic data query
