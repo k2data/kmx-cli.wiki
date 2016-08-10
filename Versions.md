@@ -1,3 +1,6 @@
+# v0.0.5
+* add update \* support for metadata data
+
 # v0.0.4
 * add select \* support for dynamic data query
 
